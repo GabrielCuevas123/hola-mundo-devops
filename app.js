@@ -9,7 +9,7 @@ const server = http.createServer((req, res) => {
       <head><title>Hola Mundo</title></head>
       <body style="font-family: Arial; text-align: center; margin-top: 100px;">
         <h1>¡Hola Mundo desde Docker! 🐳</h1>
-        <p>Práctica DevOps - ITLA</p>
+       <p>Práctica DevOps - ITLA | Desplegado automáticamente con GitHub Actions 🚀</p>
       </body>
     </html>
   `);
